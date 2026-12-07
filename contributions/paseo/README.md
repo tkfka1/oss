@@ -4,6 +4,8 @@
 
 ## 머지됨 — OpenCode 런타임 재확인
 
+![풀 리퀘스트 9593](images/pr-9593.png)
+
 - 풀 리퀘스트: [#9593](https://github.com/getpaseo/paseo/pull/9593) `fix(opencode): re-probe a v1 runtime when the provider is refreshed`
 - 이슈: [#9583](https://github.com/getpaseo/paseo/issues/9583)
 - 머지: 2026-11-14 11:00 UTC
@@ -14,6 +16,8 @@
 데몬이 떠 있는 동안 OpenCode가 1.x에서 2.x로 바뀌면, 클라이언트가 성공한 1.x 버전 확인을 계속 들고 있었습니다. 예전 서버가 끝난 뒤 요청이 실패했고, 제공자를 새로고침해도 클라이언트를 다시 만들지 않아 데몬 재시작만 회복 방법이었습니다. 강제 새로고침 때 저장된 v1 선택을 버리고 바이너리를 다시 확인하도록 고쳤습니다.
 
 ## 피드백 이후 멈춤 — 저장된 Kiro 세션 가져오기
+
+![풀 리퀘스트 12045](images/pr-12045.png)
 
 - 풀 리퀘스트: [#12045](https://github.com/getpaseo/paseo/pull/12045) `fix(kiro): import saved V2 and V3 sessions`
 - 이슈: [#10563](https://github.com/getpaseo/paseo/issues/10563)

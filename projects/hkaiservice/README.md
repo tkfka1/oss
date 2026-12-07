@@ -1,5 +1,7 @@
 # hkaiservice
 
+![hkaiservice 데모](images/screen.png)
+
 - 저장소: [tkfka1/hkaiservice](https://github.com/tkfka1/hkaiservice)
 - 데모: [tkfka1.github.io/hkaiservice](https://tkfka1.github.io/hkaiservice/)
 - 만든 날: 2026-11-27

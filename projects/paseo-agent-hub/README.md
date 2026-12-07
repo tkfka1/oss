@@ -1,5 +1,7 @@
 # Paseo 에이전트허브
 
+![호스트가 없는 에이전트허브](images/screen.png)
+
 - 저장소: [tkfka1/paseo-agent-hub](https://github.com/tkfka1/paseo-agent-hub)
 - 만든 날: 2026-12-05
 - 언어: TypeScript

@@ -1,5 +1,9 @@
 # pasear
 
+![연결 화면](images/connections.png)
+
+![로그 화면](images/logs.png)
+
 - 저장소: [tkfka1/pasear](https://github.com/tkfka1/pasear)
 - 만든 날: 2026-11-04
 - 언어: JavaScript

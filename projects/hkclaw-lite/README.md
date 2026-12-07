@@ -1,5 +1,7 @@
 # hkclaw-lite
 
+![hkclaw-lite 관리 화면](images/screen.png)
+
 - 저장소: [tkfka1/hkclaw-lite](https://github.com/tkfka1/hkclaw-lite)
 - 만든 날: 2026-04-04
 - 언어: JavaScript

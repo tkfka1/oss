@@ -1,5 +1,7 @@
 # 등용문
 
+![등용문 시작 화면](images/screen.png)
+
 - 저장소: [tkfka1/deungyongmun](https://github.com/tkfka1/deungyongmun)
 - 만든 날: 2026-11-28
 - 언어: TypeScript
