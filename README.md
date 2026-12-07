@@ -13,3 +13,4 @@
 - [pasear](projects/pasear/README.md)
 - [hkaiservice](projects/hkaiservice/README.md)
 - [hkclaw-lite](projects/hkclaw-lite/README.md)
+- [npoint](projects/npoint/README.md)
