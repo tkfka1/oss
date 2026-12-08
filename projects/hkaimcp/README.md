@@ -11,7 +11,7 @@
 MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 연결하는 라이브러리와 서비스 템플릿입니다. kongroo-dot, hkwallet, 등용문이 따로 만들던 연결 코드를 한곳에 모았습니다.
 
 - `packages/hkaimcp`: 런타임 의존성 없는 라이브러리입니다. MCP용 OAuth 2.1 인가 서버, 서명된 웹훅 전송과 SSRF 방어, Grok·Standard Webhooks 서명, MCP 이벤트를 담았습니다.
-- `template`: 바로 돌아가는 MCP 서비스입니다. Hono, MCP SDK, hkaimcp, [hkaiservice](../hkaiservice/README.md) 화면, Dockerfile로 이뤄져 있습니다. 위 화면이 템플릿의 예시 기능인 메모입니다.
+- `template`: 바로 돌아가는 MCP 서비스입니다. Hono, MCP SDK, hkaimcp, [hkaiservice](../hkaiservice/README.md) 화면으로 이뤄져 있고 `npm start`로 돌아갑니다. 위 화면이 템플릿의 예시 기능인 메모입니다.
 
 ```sh
 # 새 서비스
@@ -32,6 +32,6 @@ tkfka1/hkaimcp 템플릿으로 <무엇을 하는> MCP 서비스를 만들어 줘
 
 ## 확인
 
-웹훅 서명은 kongroo-dot 구현과 바이트 단위로 같은지, OAuth는 공식 MCP SDK 클라이언트로 처음부터 끝까지 테스트합니다. CI는 Node 22·24 테스트와 템플릿 Docker 이미지 실행까지 확인합니다.
+웹훅 서명은 kongroo-dot 구현과 바이트 단위로 같은지, OAuth는 공식 MCP SDK 클라이언트로 처음부터 끝까지 테스트합니다. CI는 Node 22·24 테스트와, 템플릿 복사본을 설치·테스트·실행하는 것까지 확인합니다.
 
 AI에게 주는 문장은 두 에이전트로 시험했습니다. Grok Build는 빈 폴더에서 "읽을 책 목록" 서비스를 만들었고(테스트 18개 통과, OAuth·승인 화면 코드는 그대로), Claude Code는 직접 만든 웹훅 코드를 hkaimcp로 바꿨습니다(알림 본문 유지, 내부 주소 차단 테스트 추가).
