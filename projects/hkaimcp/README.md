@@ -3,17 +3,33 @@
 ![템플릿 서비스의 메모 화면](images/screen.png)
 
 - 저장소: [tkfka1/hkaimcp](https://github.com/tkfka1/hkaimcp)
+- 릴리스: [v0.2.0](https://github.com/tkfka1/hkaimcp/releases/tag/v0.2.0)
 - 만든 날: 2026-12-08
 - 언어: TypeScript
 - 라이선스: MIT
 
 MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 연결하는 라이브러리와 서비스 템플릿입니다. kongroo-dot, hkwallet, 등용문이 따로 만들던 연결 코드를 한곳에 모았습니다.
 
-- `packages/hkaimcp`: 런타임 의존성 없는 라이브러리입니다. OAuth 2.1 인가 서버, 서명된 웹훅 전송과 SSRF 방어, Grok·Standard Webhooks 서명, MCP 이벤트를 담았습니다.
+- `packages/hkaimcp`: 런타임 의존성 없는 라이브러리입니다. MCP용 OAuth 2.1 인가 서버, 서명된 웹훅 전송과 SSRF 방어, Grok·Standard Webhooks 서명, MCP 이벤트를 담았습니다.
 - `template`: 바로 돌아가는 MCP 서비스입니다. Hono, MCP SDK, hkaimcp, [hkaiservice](../hkaiservice/README.md) 화면, Dockerfile로 이뤄져 있습니다. 위 화면이 템플릿의 예시 기능인 메모입니다.
 
 ```sh
+# 새 서비스
 npx degit tkfka1/hkaimcp/template my-service
+
+# 기존 서비스에 라이브러리만 (npm이 아니라 GitHub Release에서 받습니다)
+npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.2.0/hkaimcp-0.2.0.tgz
 ```
 
-웹훅 서명은 kongroo-dot 구현과 바이트 단위로 같은지 테스트하고, OAuth는 공식 MCP SDK 클라이언트로 처음부터 끝까지 테스트합니다.
+## AI 에이전트로 쓰기
+
+코딩 에이전트에게 붙여 넣는 문장, AGENTS.md 스니펫, Claude Code 스킬, `llms.txt`가 저장소에 있습니다. 자세한 문장은 [저장소 README](https://github.com/tkfka1/hkaimcp#ai-에이전트에게-맡기기)에 있습니다.
+
+```text
+tkfka1/hkaimcp 템플릿으로 <무엇을 하는> MCP 서비스를 만들어 줘.
+`npx degit tkfka1/hkaimcp/template <폴더 이름>`으로 시작하고, 복사된 AGENTS.md를 따라.
+```
+
+## 확인
+
+웹훅 서명은 kongroo-dot 구현과 바이트 단위로 같은지, OAuth는 공식 MCP SDK 클라이언트로 처음부터 끝까지 테스트합니다. CI는 Node 22·24 테스트와 템플릿 Docker 이미지 실행까지 확인합니다.
