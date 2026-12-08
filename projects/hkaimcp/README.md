@@ -3,7 +3,7 @@
 ![템플릿 서비스의 메모 화면](images/screen.png)
 
 - 저장소: [tkfka1/hkaimcp](https://github.com/tkfka1/hkaimcp)
-- 릴리스: [v0.2.0](https://github.com/tkfka1/hkaimcp/releases/tag/v0.2.0)
+- 릴리스: [v0.2.1](https://github.com/tkfka1/hkaimcp/releases/tag/v0.2.1)
 - 만든 날: 2026-12-08
 - 언어: TypeScript
 - 라이선스: MIT
@@ -18,7 +18,7 @@ MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 
 npx degit tkfka1/hkaimcp/template my-service
 
 # 기존 서비스에 라이브러리만 (npm이 아니라 GitHub Release에서 받습니다)
-npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.2.0/hkaimcp-0.2.0.tgz
+npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.2.1/hkaimcp-0.2.1.tgz
 ```
 
 ## AI 에이전트로 쓰기
