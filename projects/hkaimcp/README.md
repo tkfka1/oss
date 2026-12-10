@@ -3,14 +3,15 @@
 ![템플릿 서비스의 메모 화면](images/screen.png)
 
 - 저장소: [tkfka1/hkaimcp](https://github.com/tkfka1/hkaimcp)
-- 릴리스: [v0.2.1](https://github.com/tkfka1/hkaimcp/releases/tag/v0.2.1)
+- 릴리스: [v0.7.0](https://github.com/tkfka1/hkaimcp/releases/tag/v0.7.0)
 - 만든 날: 2026-12-08
 - 언어: TypeScript
 - 라이선스: MIT
 
 MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 연결하는 라이브러리와 서비스 템플릿입니다. kongroo-dot, hkwallet, 등용문이 따로 만들던 연결 코드를 한곳에 모았습니다.
 
-- `packages/hkaimcp`: 런타임 의존성 없는 라이브러리입니다. MCP용 OAuth 2.1 인가 서버, 서명된 웹훅 전송과 SSRF 방어, Grok·Standard Webhooks 서명, MCP 이벤트를 담았습니다.
+- `packages/hkaimcp`: 런타임 의존성 없는 라이브러리입니다. MCP용 OAuth 2.1 인가 서버, 알림 엔진(받는 곳, 재시도, Grok 키 교체, MCP events 구독, 안 읽은 알림)과 MCP 알림 도구, 서명된 웹훅 전송과 SSRF 방어, Grok·Standard Webhooks 서명을 담았습니다.
+- `hkaimcp check`: 돌고 있는 MCP 서비스가 클라이언트가 기대하는 대로 답하는지 점검하는 명령입니다. 어떤 언어로 만든 서비스든 주소만 있으면 됩니다.
 - `template`: 바로 돌아가는 MCP 서비스입니다. Hono, MCP SDK, hkaimcp, [hkaiservice](../hkaiservice/README.md) 화면으로 이뤄져 있고 `npm start`로 돌아갑니다. 위 화면이 템플릿의 예시 기능인 메모입니다.
 
 ```sh
@@ -18,8 +19,13 @@ MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 
 npx degit tkfka1/hkaimcp/template my-service
 
 # 기존 서비스에 라이브러리만 (npm이 아니라 GitHub Release에서 받습니다)
-npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.2.1/hkaimcp-0.2.1.tgz
+npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.7.0/hkaimcp-0.7.0.tgz
+
+# 돌고 있는 서비스 점검
+npx -y --package https://github.com/tkfka1/hkaimcp/releases/download/v0.7.0/hkaimcp-0.7.0.tgz hkaimcp check https://내-서비스/mcp
 ```
+
+kongroo-dot, hkwallet, 등용문 모두 OAuth와 알림을 hkaimcp로 옮겨 운영 중이고, 세 서비스와 템플릿 모두 `hkaimcp check`를 실패 없이 통과합니다.
 
 ## AI 에이전트로 쓰기
 
