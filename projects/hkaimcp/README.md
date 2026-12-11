@@ -3,7 +3,7 @@
 ![템플릿 서비스의 메모 화면](images/screen.png)
 
 - 저장소: [tkfka1/hkaimcp](https://github.com/tkfka1/hkaimcp)
-- 릴리스: [v0.7.0](https://github.com/tkfka1/hkaimcp/releases/tag/v0.7.0)
+- 릴리스: [v1.0.0](https://github.com/tkfka1/hkaimcp/releases/tag/v1.0.0)
 - 만든 날: 2026-12-08
 - 언어: TypeScript
 - 라이선스: MIT
@@ -19,13 +19,15 @@ MCP 서비스를 Grok Bot, OpenAI dots, Meta Muse, Paseo, Codex, Claude Code에 
 npx degit tkfka1/hkaimcp/template my-service
 
 # 기존 서비스에 라이브러리만 (npm이 아니라 GitHub Release에서 받습니다)
-npm i https://github.com/tkfka1/hkaimcp/releases/download/v0.7.0/hkaimcp-0.7.0.tgz
+npm i https://github.com/tkfka1/hkaimcp/releases/download/v1.0.0/hkaimcp-1.0.0.tgz
 
 # 돌고 있는 서비스 점검
-npx -y --package https://github.com/tkfka1/hkaimcp/releases/download/v0.7.0/hkaimcp-0.7.0.tgz hkaimcp check https://내-서비스/mcp
+npx -y --package https://github.com/tkfka1/hkaimcp/releases/download/v1.0.0/hkaimcp-1.0.0.tgz hkaimcp check https://내-서비스/mcp
 ```
 
 kongroo-dot, hkwallet, 등용문 모두 OAuth와 알림을 hkaimcp로 옮겨 운영 중이고, 세 서비스와 템플릿 모두 `hkaimcp check`를 실패 없이 통과합니다.
+
+1.0부터 공개 API를 유의적 버전으로 지킵니다([STABILITY.md](https://github.com/tkfka1/hkaimcp/blob/main/STABILITY.md)). 문서는 영어가 기본이고 한국어판(`*.ko.md`)이 함께 있습니다. SQLite와 PostgreSQL 저장소를 지원하고, 알림은 여러 프로세스에서 보내도 한 번씩만 갑니다.
 
 ## AI 에이전트로 쓰기
 
